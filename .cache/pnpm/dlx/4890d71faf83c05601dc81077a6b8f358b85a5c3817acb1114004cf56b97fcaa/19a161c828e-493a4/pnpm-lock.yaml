@@ -1,0 +1,24 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      create-vite:
+        specifier: 8.0.2
+        version: 8.0.2
+
+packages:
+
+  create-vite@8.0.2:
+    resolution: {integrity: sha512-vWwuyDtHTOc0FKs6efl2FeDRp+zZ8MjvS1fKZachMQWgpOSc+ORTZtclgVqZj8J1ZFaeDbgKtxE/VhzlfBqZCw==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+
+snapshots:
+
+  create-vite@8.0.2: {}
